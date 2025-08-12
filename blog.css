@@ -1,0 +1,111 @@
+.img-blog{
+    width: 100%;
+    border-radius: 10px;
+   
+    
+}
+.cantainer1-blog{
+    width: 1200px;
+    
+    border: solid 0.1px rgba(58, 55, 55, 0.527);
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    margin-left: 250px;
+    border-radius: 10px;
+   
+ 
+}
+.btn-blog{
+    width: 150px;
+    height: 40px;
+    background: rgba(64, 85, 89, 0.206);
+    margin-left:30px;
+    border: 0;
+    border-radius: 30px;
+}
+
+
+h1,h2{
+    padding-left:20px ;
+    margin-top: 10px;
+}
+.btn2-blog{
+    width: 150px;
+    height: 40px;
+    background: rgb(255, 255, 255);
+    margin-left:10px;
+    border: 0;
+    border-radius: 30px; 
+    margin-top: 30px;
+}
+.cantainer2-blog{
+    width: 850px;
+    height: 50px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+}
+.btn-ctn2-blog{
+    width: 100px;
+    height: 40px;
+    background:rgba(64, 85, 89, 0.206);
+    border: 0;
+    border-radius: 30px;
+    margin-top: 30px;
+}
+.cantainer3-blog{
+    width: 1250px;
+    height: 1700px;
+    background: rgb(255, 255, 255);
+   padding-top: 50px;
+    margin-left: 250px;
+   display: flex;
+   justify-content: space-between;
+   flex-wrap: wrap;
+
+}
+.boxes-ctnr3-blog{
+    height: 500px;
+    width: 400px;
+    border: solid rgba(87, 79, 79, 0.146) 0.1px ;
+    border-radius: 10px;
+}
+img{
+    border-radius: 10px;
+   
+}
+.btn-boxes-blog{
+    width: 200px;
+    height: 35px;
+    background: rgba(64, 85, 89, 0.206);
+    margin-left:10px;
+    border: 0;
+    border-radius: 30px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cantainer4-blog{
+    width: 900px;
+    height: 300px;
+    background: #00000007;
+    margin-top: 150px;
+    
+
+}
+.innerbox-ctnr4{
+    width: 400px;
+    height: 30px;
+    background-color:#00000007;
+    margin-top: 30px;
+    display: flex;
+}
+.btn-innerbox-ctnr4{
+    width: 100px;
+    margin-left: 20px;
+    background-color: #18272efe;
+    color: #ffffff;
+    border-radius: 10px;
+}

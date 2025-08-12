@@ -1,0 +1,135 @@
+body{
+    margin: 0;
+}
+.cntct-cantainer{
+    width: 100%;
+    display: flex;
+}
+.cntct-cantainer1{
+    width: 50%;
+ 
+    background: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.cntct-cantainer2{
+    width: 50%;
+   
+    background: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.box1-cntct1{
+    width: 700px;
+    height: 600px;
+    border: solid 0.1px rgba(58, 50, 50, 0.072);
+    margin-top: 50px;
+    background: white;
+    
+    
+    
+   
+}
+
+
+h2{
+    margin-top: 7px;
+    margin-left: 50px;
+}
+h1{
+    margin: 50px;
+    font-size: 25px;
+}
+.btn1-box1-ctnct1{
+width: 600px;
+height: 45px;
+margin-left: 50px;
+background: #22C55EFF; 
+border: 0;
+border-radius: 10px;
+display: flex;
+justify-content: center;
+align-items: center;
+color: aliceblue;
+font-size: 20px;
+
+}
+.btn2-box1-ctnct1{
+   width: 600px;
+height: 45px;
+margin-left: 50px;
+background: rgba(41, 50, 229, 0.755); 
+border: 0;
+border-radius: 10px;
+display: flex;
+justify-content: center;
+align-items: center;
+color: aliceblue;
+font-size: 20px;
+margin-top: 20px;
+    }
+    .material-symbols-outlined{
+color: aliceblue;
+
+
+
+ }
+ .box1-cntct2{
+    width: 700px;
+    height: 800px;
+    border: solid 0.1px rgba(13, 13, 12, 0.231);
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    
+ }
+ .frm{
+    margin-left: 30px;
+   display: flex;
+   flex-direction: column;
+   margin-top: 5px;
+
+ }
+ 
+
+ .name-form{
+    width: 600px;
+    height: 50px;
+    border: solid rgba(128, 128, 128, 0.618) 0.1px;
+    border-radius: 4px;
+    font-size: 15px;
+    margin-top: 20px;
+   
+ }
+ .btn-form{
+    width: 600px;
+height: 55px;
+margin-left: 50px;
+background: rgba(27, 56, 67, 0.737); 
+border: 0;
+border-radius: 10px;
+display: flex;
+justify-content: center;
+align-items: center;
+color: aliceblue;
+font-size: 20px;
+margin-top: 30px;
+ }
+ .box2-ctnr2{
+    width: 700px;
+    height: 300px;
+   border: solid rgba(108, 97, 97, 0.347) 0.1px;
+    margin-top: 70px;
+ }
+ .insta{
+    width: 200px;
+    height: 70px;
+    background: rgb(255, 255, 255);
+    margin-left: 80px;
+    display: flex;
+    justify-content: space-between;
+ }
+ 
+ 

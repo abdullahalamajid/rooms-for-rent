@@ -1,0 +1,127 @@
+.cantainer1{
+    width: 100%;
+    background: #ffffff;
+    height: 450px;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.cantainer2{
+    width: 100%;
+    background: #f6f0f06a;
+    height: 450px;
+    display:flex ;
+ justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+
+}
+.box1-ctnr2{
+    width: 550px;
+    height: 250px;
+    background: #ffffff;
+    margin-left: 70px;
+    border: 0.5px solid #19161674;
+    border-radius: 15px;
+ 
+}
+
+.cantainer3{
+    width: 100%;
+    background: #ffffff;
+    height: 600px;
+ 
+}
+.boxs{
+ width: 1200px;
+   height: 280px;
+   background: #ffffff;
+   margin-left: 250px;
+   margin-top: 50px;
+   display: flex;
+   justify-content: space-between;
+  
+}
+.inerbox-boxes-ctnr3{
+ width: 270px;
+ height: 300px;
+ background-color: rgb(255, 255, 255);
+ border: #72676752 solid 0.3px;
+ display:flex ;
+ flex-wrap: wrap;
+ align-items: center;
+ flex-direction: column;
+
+
+}
+.img-boxes{
+    width: 170px;
+    height: 150px;
+     margin-top: -2px;
+}
+h4{
+    margin-top: 10PX;
+    
+}
+
+
+
+
+.cantainer4{
+    width: 100%;
+    background: #f3ebeb53;
+    height: 750px;
+    
+}
+.h1-ctnr4{
+  padding-top: 40px;
+  font-size: 40px;
+}
+.card-ctnr4{
+    width: 650px;
+    height: 580px;
+    background: #ffffff53;
+    margin-left: 200px;
+    margin-top: 100px;
+    border-right: 2px solid rgb(32, 72, 75)  ; 
+    display: flex;
+    
+    
+}
+.box-card-ctnr4{
+    width: 580px;
+    height: 500px;
+    background:  #f3ebeb53;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.inerbox-box-ctnr4{
+    width: 90px;
+    height: 500px;
+    background-color: #f3ebeb53;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+
+}
+.smallbox{
+    width: 570px;
+    height: 100px;
+    border-radius: 10px;
+    border: solid rgba(0, 0, 0, 0.182) 0.1px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+
+}
+
+
+
+.cantainer5{
+    width: 100%;
+    background: #ffffff;
+    height: 700px;
+  
+}
